@@ -2,7 +2,7 @@
 
 # Hi there 👋 I'm Mas'ud Ndatsu
 
-### Backend Software Engineer · Distributed Systems · Blockchain Infrastructure
+### Backend Software Engineer · Distributed Systems · Blockchain . Cloud
 
 Building reliable backend systems, distributed infrastructure, and AI-powered applications.
 
