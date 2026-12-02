@@ -14,7 +14,7 @@ Building reliable backend systems, distributed infrastructure, and AI-powered ap
 
 - 🏢 Building [**Chenji Labs**](https://chenjilabs.com) — an institutional AI and digital systems company.
 - ⚙️ Designing backend systems, APIs, distributed architectures, and cloud-native applications.
-- 💻 Working with Go, TypeScript, Node.js, PostgreSQL, Redis, Docker, and cloud infrastructure.
+- 💻 Working with Go, Python, TypeScript, Node.js, PostgreSQL, Redis, Docker, and cloud infrastructure.
 - 🔭 Exploring distributed systems, blockchain infrastructure, consensus algorithms, and systems engineering.
 - 🌱 Deepening my expertise in Go, Linux, concurrency, and cloud-native infrastructure.
 - 📫 Reach me through [LinkedIn](https://www.linkedin.com/in/mas-ud-ndatsu-2b29831aa/).
