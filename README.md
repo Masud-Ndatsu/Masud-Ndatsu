@@ -12,7 +12,7 @@ Building reliable backend systems, distributed infrastructure, and AI-powered ap
 
 ### 👨‍💻 About Me
 
-- 🏢 Building [**Chenji Labs**](https://chenjilabs.com) — an institutional AI and digital systems company.
+- 🏢 Building [**Chenji**](https://chenji.co)
 - ⚙️ Designing backend systems, APIs, distributed architectures, and cloud-native applications.
 - 💻 Working with Go, Python, TypeScript, Node.js, PostgreSQL, Redis, Docker, and cloud infrastructure.
 - 🔭 Exploring distributed systems, blockchain infrastructure, consensus algorithms, and systems engineering.
@@ -51,10 +51,10 @@ Building reliable backend systems, distributed infrastructure, and AI-powered ap
 
 | Application | Description | Link |
 |---|---|---|
-| **Chenji Seller** | Seller management, commerce operations, and business workflows. | Coming soon |
-| **Chenji Logistics** | Logistics management, shipment coordination, tracking, and SaaS infrastructure. | Coming soon |
-| **Chenji Finance** | Financial workflows and payment infrastructure. | Coming soon |
-| **Chenji AI** | AI-powered business intelligence and institutional workflows. | Coming soon |
+| **Chenji Seller** | Coming soon |
+| **Chenji Logistics** | Coming soon |
+| **Chenji Finance** | Coming soon |
+| **Chenji AI** | Coming soon |
 
 ### 🏗️ Engineering at Chenji
 
