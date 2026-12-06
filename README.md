@@ -12,7 +12,7 @@ Building reliable backend systems, distributed infrastructure, and AI-powered ap
 
 ### 👨‍💻 About Me
 
-- 🏢 Building [**Chenji**](https://chenji.co) and [**Tagg**]
+- 🏢 Building [**Chenji**](https://chenji.co) and [**Tagg**](https://usetaggs.vercel.app)
 - ⚙️ Designing backend systems, APIs, distributed architectures, and cloud-native applications.
 - 💻 Working with Go, Python, TypeScript, Node.js, PostgreSQL, Redis, Docker, and cloud infrastructure.
 - 🔭 Exploring distributed systems, blockchain infrastructure, consensus algorithms, and systems engineering.
